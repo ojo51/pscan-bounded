@@ -1,0 +1,12 @@
+{
+  "name": "pscan-bounded",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bounded TCP port scanner for a single host",
+  "author": "Caleb Bryant",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --experimental-strip-types tests/"
+  }
+}
